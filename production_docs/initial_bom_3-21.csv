@@ -199,7 +199,7 @@ Toolhead,,,,
 >>>>,,EL-MS0480,2,pce
 >>>>,,EL-WR0105,180,mm
 >>>>,,EL-WR0103,180,mm
-hotend assembly,,,,
+,hotend assembly,,,
 >,hardened steel hot end ,AS-HE0042,1,pce
 >,Extruder mount with inserts,PP-IS0053,1,pce
 >>,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",HD-MS0030,3,pce
@@ -225,8 +225,8 @@ hotend assembly,,,,
 >,Aero Mirrored Body w/ Threaded Insert ,PP-MP0204,1,pce
 >,E3D Aero Steel Pinion Gear w/ set screw ,PP-MP0205,1,pce
 >,Titan Extruder Hobb (Hardened Stainless Steel) – Frosted,PP-FP0154,1,pce
-Y axis,,,1,pce
->,"Treated Wiper Pad, 25 x 90mm, Standard Mount",AS-PR0153,2,pce
+,Y axis,,1,pce
+>,"Treated Wiper Pad, 25 x 90mm, quiver Mount",,2,pce
 >>,"Treated Wiper Pad, 9"" x 6"" Pad",AS-PR0152,90,mm
 >,"Y-Bearing Holder Assembly, Taz Pro",AS-PR0121,4,pce
 >>,DryLin® R - Solid Polymer Bearing RJMP-01-10mm,HD-BU0030,1,pce
@@ -293,7 +293,7 @@ Y axis,,,1,pce
 >,M3x16 Stainless FHCS,HD-BT0082,4,pce
 >,"Bed Leveling Washer, 303 SST",PP-MP0082,4,pce
 >,"Metric 18-8 Stainless Steel Unthreaded Spacer, 8mm OD, 10mm Length, M3 Screw Size",HD-MS0287,4,pce
-Frame,,,,pce
+,Frame,,,pce
 >,Spool Arm Assembly,AS-PR0137,1,pce
 >,"T-Slot dust cover, cut, 285mm",AS-PR0150,1,pce
 >,"T-Slot Dust cover, cut, 522mm",AS-PR0151,1,pce
@@ -313,7 +313,7 @@ Frame,,,,pce
 >,"Frame Foot, Taz Pro",PP-GP0409,4,pce
 >,"Electronic Chassis Mount- Front, Taz Pro",PP-GP0410,1,pce
 >," Electronic Chassis Mount- Back, Taz Pro",PP-GP0411,2,pce
-X carriage,,,,pce
+,X carriage,,,pce
 >,X Double Bearing Holder Sub-Assembly,,1,pce
 >>,X Double Bearing Holder with Bushings,,1,pce
 >>,"DryLin® R - Solid Precision Polymer Bearing RJMP-01, 12mm",HD-BU0029,2,pce
@@ -333,6 +333,8 @@ X carriage,,,,pce
 >>>>,"12mm Retaining Ring, Taz Pro",PP-GP0392,1,pce
 >>>>,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",RM-AB0105,,pce
 >,X-Belt Tensioner with Inserts,PP-IS0102,1,pce
+,"[PP-GP0378] X Belt Tensioner, Taz Pro",PP-GP0378,1,pce
+,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",RM-AB0105,3,g
 >,"Black-Oxide Alloy Steel Socket Head Screw M3 x 0.5 mm Thread, 16 mm Long",HD-BT0185,1,pce
 >,"Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",HD-WA0038,5,pce
 >,1164-2P-06-2MR-1164-06 / GT 3 Single Sided Neoprene Belt - 1164mm by 6mm ,HD-BL0032,1,pce
@@ -343,7 +345,7 @@ X carriage,,,,pce
 >>,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",HD-MS0030,3,pce
 >,extruder cap,,1,pce
 >,"Black-Oxide Alloy Steel Hex Drive Flat Head Screw M3 x 0.5 mm Thread, 22 mm Long",HD-BT0204,2,pce
-X end left,,,,pce
+,X end left,,,pce
 >,Z Idler Assembly,AS-PR0129,1,pce
 >>,866-2P-06 POWERHOUSE™ BELT,HD-BL0023,1,pce
 >>,YZ Idler,PP-MP0225,1,pce
@@ -389,7 +391,7 @@ X end left,,,,pce
 >,"Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",HD-WA0038,6,pce
 >,"Z Lower Left, Taz Pro",PP-GP0360,1,pce
 >,"Belt Anchor, Taz Pro",PP-GP0394,1,pce
-x end right,,,1,pce
+,x end right,,1,pce
 >,X-End Idler Assembly,AS-PR0127,1,pce
 >>,M3 Set Screw (Grub Screw),HD-BT0012,2,pce
 >>,"Black-Oxide Alloy Steel Socket Head Screw M3 x 0.5 mm Thread, 16 mm Long",HD-BT0185,2,pce
@@ -428,7 +430,7 @@ x end right,,,1,pce
 >,"Black-Oxide 18-8 Stainless Steel Flat Washer, M5 Screw Size, 5.3mm ID, 10.0mm OD",HD-WA0040,1,pce
 >,"Z Lower Right, Taz Pro",PP-GP0359,1,pce
 >,"Belt Anchor, Taz Pro",PP-GP0394,1,pce
-electronics chassis,,,,pce
+,electronics chassis,,,pce
 ,Electronics chassis,PP-FP0163,1,pce
 ,electronics chassis cover,PP-FP0164,1,pce
 >,[EL-MS0346] MOD PWR ENTRY INLET W/FUSE 6A - IEC C14 Receptacle – AC Filter 6A 250VA,EL-MS0346,1,pce
@@ -439,7 +441,7 @@ electronics chassis,,,,pce
 >,"Metric Zinc-Plated Steel Nylon-Insert Locknut, Class 8, M3 Screw sz, .5MM pitch, 5.5MM W, 4MM H",HD-NT0001,6,pce
 >,"Metric 18-8 Stainless Steel External Serrated Lock Washer, M3 Screw Size, 6mm OD, 0.4mm min Thick",HD-WA0035,2,pce
 >,"Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",HD-WA0038,19,pce
->,"TAZ Interconnect Cover, Quiver",PP-FP0153,1,pce
+>,TAZ Interconnect Cover,,1,pce
 >,"Black Adhesive-Back Bumper, Square, Polyurethane, 3/4"" Wide, 1/4"" High",HD-MS0336,2,pce
 >,"Black Oxide Class 10.9 Steel Button-Head Socket Cap Screw M3 Size, 20 mm Length, .5 mm Pitch, pkg 100 ",HD-BT0171,4,pce
 >,"316 Stainless Steel, Button Head - M3 x 0.5mm Thread, 10mm Long",HD-BT0234,1,pce
