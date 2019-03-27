@@ -4,10 +4,10 @@ Internal harness,,,,
 >>>,,EL-CA0078,200,mm
 >>,y endstop harness,EL-HR0177,1,pce
 >>>,,EL-MS0059,4,pce
->>>,,EL-WR0120,460,mm
+>>>,,EL-WR0120,660,mm
 >>>,,PC-CN0003,2,pce
 >>,CD dual extruder harness,EL-HR0176,1,pce
->>>,,EL-WR0099,175,mm
+>>>,,EL-WR0099,130,mm
 >>>,,EL-MS0133,1,pce
 >>>,,EL-MS0124,9,pce
 >>>,,EL-MS0059,6,pce
@@ -18,22 +18,25 @@ Internal harness,,,,
 >>>,,EL-MS0141,1,pce
 >>>,,EL-WR0103,200,mm
 >>>,,EL-WR0104,260,mm
->>>,,EL-WR0105,200,mm
+>>>,,EL-WR0105,100,mm
 >>,CB extruder harness,EL-HR0175,1,pce
 >>>,,EL-WR0099,175,mm
 >>>,,EL-MS0059,22,pce
 >>>,,PC-CN0058,1,pce
 >>>,,EL-MS0062,1,pce
->>>,,EL-MS0362,4,pce
+>>>,,EL-MS0362,2,pce
 >>>,,PC-CN0032,2,pce
 >>>,,PC-CN0001,2,pce
->>>,,EL-WR0103,200,mm
+>>>,,EL-WR0103,400,mm
 >>>,,EL-WR0107,200,mm
 >>>,,EL-WR0111,200,mm
 >>>,,EL-WR0109,200,mm
->>>,,EL-WR0104,200,mm
+>>>,,EL-WR0104,400,mm
 >>>,,EL-WR0105,200,mm
 >>>,,EL-WR0119,200,mm
+>>>,,EL-MS0342,1,pce
+>>>,,EL-MS0141,2,pce
+>>>,,EL-MS0259,42.5,pce
 >>,x harness,EL-HR0173,,
 >>>, ,EL-WR0099,180,mm
 >>>,,EL-MS0059,13,pce
@@ -143,7 +146,7 @@ External harness,,,,
 >>>,,EL-MS0355,1,pce
 >>>,,EL-MS0351,4,pce
 >>>,,EL-MS0141,1,pce
->>>,,EL-WR0107,350,mm
+>>>,,EL-WR0107,700,mm
 >>>,,EL-MS0142,2,pce
 >>>,,EL-MS0247,125,mm
 >>,y bed harness,EL-HR0180,,
@@ -158,7 +161,7 @@ External harness,,,,
 >>>,,EL-WR0157,430,mm
 >>,yz end harness,EL-HR0181,,
 >>>,,EL-WR0099,1470,mm
->>>,,EL-MS0247,105,mm
+>>>,,EL-MS0247,205,mm
 >>>,,EL-MS0205,20,pce
 >>>,,HD-TB0075,180,mm
 >>>,,EL-WR0157,1350,mm
@@ -171,8 +174,9 @@ External harness,,,,
 >>,y motor ground extension,EL-HR0182,,
 >>>,,PC-CN0001,1,pce
 >>>,,EL-MS0059,1,pce
->>>,,EL-WR0105,25,mm
->>>,,EL-MS0141,2,pce
+>>>,,EL-WR0105,195,mm
+>>>,,EL-MS0141,1,pce
+>>>,,EL-MS0142,2,pce
 Toolhead,,,,
 >>>,extruder motor harness,AS-CB0061,,
 >>>>,,EL-MS0351,4,pce
