@@ -541,7 +541,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,EL-WR0107,[EL-WR0107] 24AWG Stranded – White,70,cm,,,,Allcable,HU1569247WE,"ft, 1000",0.00 USD/mm,0.05 USD
 ,> > > > > ,EL-WR0157,"[EL-WR0157] SELF-WRAPPING BRAIDED SLEEVING - 1/4"" - BLACK - 200 FT SPOOL ",270,mm,,,,Allcable,F6N0.25BK ,"ft, 200",0.00 USD/mm,0.64 USD
 ,> > > > > ,HD-TB0075,"[HD-TB0075] Heat-Shrink Tubing, 25 Feet Long, 0.38"" ID Before Shrinking",0.01,"ft, 25",,McMaster-Carr,7856K76,McMaster-Carr,7856k76,"ft, 25",0.00 USD/mm,0.19 USD
-,> > > > > ,PC-CN0060,[PC-CN0060] Female 10 pin Molex Connector Housing ,1,PCE,,,50-57-9410,TTI Global Distribution,50-57-9410,PCE,0.18 USD/PCE,0.18 USD
+,> > > > > ,PC-CN0059,[PC-CN0059] Male 10 pin Molex Connector Housing,1,PCE,,Molex,70107-0009,TTI Global Distribution,70107-0009,PCE,0.40 USD/PCE,0.40 USD
 ,> > > > ,EL-HR0180,"[EL-HR0180] TAZ Redgum, Y Bed Harness",1,PCE,,,,CCX Corp.*,,PCE,8.50 USD/PCE,8.50 USD
 ,> > > > > ,EL-MS0059,[EL-MS0059] Molex-CONN TERM FEMALE 22-24AWG TIN Reels of 20K,5,PCE,,Molex,16-02-0086 ,TTI Global Distribution,16-02-0086,PCE,0.02 USD/PCE,0.08 USD
 ,> > > > > ,EL-MS0205,[EL-MS0205] Molex-CONN TERM MALE 22-24AWG TIN - Reels of 20K,5,PCE,,Molex,16-02-0107,TTI Global Distribution,16-02-0107,PCE,0.02 USD/PCE,0.09 USD
@@ -634,4 +634,4 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> ,SH-PG0019,"[SH-PG0019] Avery® White Shipping Labels for Laser Printers with TrueBlock Technology, 2 Inches x 4 Inches (5963)",1,PCE,,,S-3845,Amazon,B00006HP6D ,"pkg, 2500",0.02 USD/PCE,0.02 USD
 ,> ,SH-PG0069,"[SH-PG0069] 3M 8898 Economy Strapping Tape - 1⁄2"" x 60 yards",700,mm,,,,"Preferred Packaging Products, Inc. ",RG-300 .5”,"yd, 60",0.00 USD/mm,0.02 USD
 ,> ,SH-PG0131,"[SH-PG0131] #260 White Reinforced Gummed Tape with LulzBot Printed Logo, 10 Pack",3660,mm,,"Preferred Packaging Products, Inc. ",0815,"Preferred Packaging Products, Inc. ",0815,Roll 450' - 10pk,0.00 USD/mm,3.52 USD
-,,,,,,,,,,,,Total BoM Price:,"1,072.92 USD"
+,,,,,,,,,,,,Total BoM Price:,"1,073.14 USD"
