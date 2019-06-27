@@ -219,9 +219,9 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,EL-HR0174,"[EL-HR0174] TAZ Redgum, Bed Power Harness",1,PCE,,,,CCX Corp.*,,PCE,9.76 USD/PCE,9.76 USD
 ,> > > > > ,EL-MS0008,"[EL-MS0008] Anderson-Heavy Duty Power Connectors HOUSING ONLY, BLACK-BULK POWERPOLE 15/45",4,PCE,,Anderson Power Products,879-1327G6-BK,Sager Electronics,879-1327G6-BK,PCE,0.19 USD/PCE,0.76 USD
 ,> > > > > ,EL-MS0010,[EL-MS0010] Heavy Duty Power Connectors POWERPOLE 15A CONT,4,PCE,,Anderson Power Products,1332-BK,Sager Electronics,1332-BK,PCE,0.11 USD/PCE,0.46 USD
-,> > > > > ,EL-WR0135,[EL-WR0135] WIRE MTW 16AWG PPL 500ft SPOOL 600V 26-STRAND BARE COPPER - Purple,90,cm,,,MTW16VT,Allcable,MTW16VT,"ft, 500",0.00 USD/mm,0.02 USD
-,> > > > > ,EL-WR0157,"[EL-WR0157] SELF-WRAPPING BRAIDED SLEEVING - 1/4"" - BLACK - 200 FT SPOOL ",430,mm,,,,Allcable,F6N0.25BK ,"ft, 200 (fixed)",0.00 USD/mm,0.51 USD
-,> > > > > ,HD-TB0075,"[HD-TB0075] Heat-Shrink Tubing, 25 Feet Long, 0.38"" ID Before Shrinking",0.01,"ft, 25",,McMaster-Carr,7856K76,McMaster-Carr,7856k76,"ft, 25",0.00 USD/mm,0.00 USD
+,> > > > > ,EL-WR0135,[EL-WR0135] WIRE MTW 16AWG PPL 500ft SPOOL 600V 26-STRAND BARE COPPER - Purple,90,cm,,,MTW16VT,Allcable,MTW16VT,"ft, 500",0.00 USD/mm,0.17 USD
+,> > > > > ,EL-WR0157,"[EL-WR0157] SELF-WRAPPING BRAIDED SLEEVING - 1/4"" - BLACK - 200 FT SPOOL ",430,mm,,,,Allcable,F6N0.25BK ,"ft, 200 (fixed)",0.00 USD/mm,0.31 USD
+,> > > > > ,HD-TB0075,"[HD-TB0075] Heat-Shrink Tubing, 25 Feet Long, 0.38"" ID Before Shrinking",0.01,"ft, 25",,McMaster-Carr,7856K76,McMaster-Carr,7856k76,"ft, 25",0.00 USD/mm,0.19 USD
 ,> > > > ,EL-HR0175,"[EL-HR0175] TAZ Redgum,  CB Extruder Harness",1,PCE,,,,CCX Corp.*,,PCE,13.95 USD/PCE,13.95 USD
 ,> > > > > ,EL-MS0059,[EL-MS0059] Molex-CONN TERM FEMALE 22-24AWG TIN Reels of 20K,22,PCE,,Molex,16-02-0086 ,TTI Global Distribution,16-02-0086,PCE,0.02 USD/PCE,0.35 USD
 ,> > > > > ,EL-MS0062,[EL-MS0062] MOLEX-CONN HOUSING 4POS .100 W/LATCH,1,PCE,,,050579404,Sager Electronics,050579404,PCE,0.06 USD/PCE,0.06 USD
@@ -263,16 +263,16 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,EL-HR0178,"[EL-HR0178] TAZ Redgum, Extruder Harness",1,PCE,,,,CCX Corp.*,,PCE,26.40 USD/PCE,26.40 USD
 ,> > > > > ,EL-MS0205,[EL-MS0205] Molex-CONN TERM MALE 22-24AWG TIN - Reels of 20K,14,PCE,,Molex,16-02-0107,TTI Global Distribution,16-02-0107,PCE,0.02 USD/PCE,0.26 USD
 ,> > > > > ,EL-MS0479,[EL-MS0479] CONN TERM FEMALE 20-24AWG TIN (Micro-Fit 3.0™) 12K REEL,13,PCE,,Molex,43030-0001,TTI Global Distribution,43030-0001,PCE,0.02 USD/PCE,0.22 USD
-,> > > > > ,EL-WR0099,[EL-WR0099] Shielded 22AWG UL2464 4 COND,102,cm,,,,Allcable,C0762A.41.10,"ft, 1000",0.00 USD/mm,0.10 USD
-,> > > > > ,EL-WR0103,[EL-WR0103] 24AWG Stranded – Red,204,cm,,,,Allcable,HU1569247RD,"ft, 1000",0.00 USD/mm,0.02 USD
-,> > > > > ,EL-WR0104,[EL-WR0104] 24AWG Stranded – Orange,204,cm,,,,Allcable,HU1569247OE,"ft, 1000",0.00 USD/mm,0.02 USD
-,> > > > > ,EL-WR0105,[EL-WR0105] 24AWG Stranded – Black,102,cm,,,,Allcable,HU1569247BK,"ft, 1000",0.00 USD/mm,0.01 USD
-,> > > > > ,EL-WR0107,[EL-WR0107] 24AWG Stranded – White,102,cm,,,,Allcable,HU1569247WE,"ft, 1000",0.00 USD/mm,0.01 USD
-,> > > > > ,EL-WR0109,[EL-WR0109] 24AWG Stranded – Yellow,102,cm,,,,Allcable,HU1569247YW,"ft, 1000",0.00 USD/mm,0.01 USD
-,> > > > > ,EL-WR0111,[EL-WR0111] 24AWG Stranded – Blue,102,cm,,,,Allcable,HU1569247BE,"ft, 1000",0.00 USD/mm,0.01 USD
-,> > > > > ,EL-WR0119,[EL-WR0119] 24AWG Stranded Wire – Green,102,cm,,,,Allcable,HU1569247GN,"ft, 1000",0.00 USD/mm,0.01 USD
-,> > > > > ,EL-WR0157,"[EL-WR0157] SELF-WRAPPING BRAIDED SLEEVING - 1/4"" - BLACK - 200 FT SPOOL ",960,mm,,,,Allcable,F6N0.25BK ,"ft, 200 (fixed)",0.00 USD/mm,1.14 USD
-,> > > > > ,HD-TB0075,"[HD-TB0075] Heat-Shrink Tubing, 25 Feet Long, 0.38"" ID Before Shrinking",0.01,"ft, 25",,McMaster-Carr,7856K76,McMaster-Carr,7856k76,"ft, 25",0.00 USD/mm,0.00 USD
+,> > > > > ,EL-WR0099,[EL-WR0099] Shielded 22AWG UL2464 4 COND,102,cm,,,,Allcable,C0762A.41.10,"ft, 1000",0.00 USD/mm,1.03 USD
+,> > > > > ,EL-WR0103,[EL-WR0103] 24AWG Stranded – Red,204,cm,,,,Allcable,HU1569247RD,"ft, 1000",0.00 USD/mm,0.15 USD
+,> > > > > ,EL-WR0104,[EL-WR0104] 24AWG Stranded – Orange,204,cm,,,,Allcable,HU1569247OE,"ft, 1000",0.00 USD/mm,0.15 USD
+,> > > > > ,EL-WR0105,[EL-WR0105] 24AWG Stranded – Black,102,cm,,,,Allcable,HU1569247BK,"ft, 1000",0.00 USD/mm,0.08 USD
+,> > > > > ,EL-WR0107,[EL-WR0107] 24AWG Stranded – White,102,cm,,,,Allcable,HU1569247WE,"ft, 1000",0.00 USD/mm,0.08 USD
+,> > > > > ,EL-WR0109,[EL-WR0109] 24AWG Stranded – Yellow,102,cm,,,,Allcable,HU1569247YW,"ft, 1000",0.00 USD/mm,0.08 USD
+,> > > > > ,EL-WR0111,[EL-WR0111] 24AWG Stranded – Blue,102,cm,,,,Allcable,HU1569247BE,"ft, 1000",0.00 USD/mm,0.08 USD
+,> > > > > ,EL-WR0119,[EL-WR0119] 24AWG Stranded Wire – Green,102,cm,,,,Allcable,HU1569247GN,"ft, 1000",0.00 USD/mm,0.08 USD
+,> > > > > ,EL-WR0157,"[EL-WR0157] SELF-WRAPPING BRAIDED SLEEVING - 1/4"" - BLACK - 200 FT SPOOL ",960,mm,,,,Allcable,F6N0.25BK ,"ft, 200 (fixed)",0.00 USD/mm,0.70 USD
+,> > > > > ,HD-TB0075,"[HD-TB0075] Heat-Shrink Tubing, 25 Feet Long, 0.38"" ID Before Shrinking",0.01,"ft, 25",,McMaster-Carr,7856K76,McMaster-Carr,7856k76,"ft, 25",0.00 USD/mm,0.19 USD
 ,> > > > > ,PC-CN0057,[PC-CN0057] Male 16 pin Molex Connector Housing,1,PCE,,,70107-0015,Sager Electronics,70107-0015,PCE,0.63 USD/PCE,0.63 USD
 ,> > > > > ,PC-CN0099,[PC-CN0099] CONN RECEPT 20POS 3MM DUAL ROW,1,PCE,,Molex,0430252000,TTI Global Distribution,43025-2000,PCE,0.36 USD/PCE,0.36 USD
 ,> > > > ,EL-HR0179,"[EL-HR0179] TAZ Redgum, X Harness",1,PCE,,,,CCX Corp.*,,PCE,13.13 USD/PCE,13.13 USD
@@ -282,18 +282,18 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,EL-MS0247,"[EL-MS0247] Heat Shrink Tubing – 0.19-0.09 – Black, 100'",125,mm,,3M,88-01870,Electronics Distributors Corp.,88-01870,"PCE, 100'",0.00 USD/mm,0.10 USD
 ,> > > > > ,EL-MS0351,"[EL-MS0351] JST - CONN TERM CRIMP PH 24-30AWG - 8,000 Unit Reel",4,PCE,,JST Sales America,SPH-002T-P0.5S,Future Electronics,,PCE,0.01 USD/PCE,0.05 USD
 ,> > > > > ,EL-MS0355,[EL-MS0355] CONN HOUSING PH 6POS 2MM WHITE,1,PCE,,JST Sales America,PHR-6,Future Electronics,PHR-6,PCE,0.04 USD/PCE,0.04 USD
-,> > > > > ,EL-WR0099,[EL-WR0099] Shielded 22AWG UL2464 4 COND,40,cm,,,,Allcable,C0762A.41.10,"ft, 1000",0.00 USD/mm,0.04 USD
-,> > > > > ,EL-WR0107,[EL-WR0107] 24AWG Stranded – White,70,cm,,,,Allcable,HU1569247WE,"ft, 1000",0.00 USD/mm,0.01 USD
-,> > > > > ,EL-WR0157,"[EL-WR0157] SELF-WRAPPING BRAIDED SLEEVING - 1/4"" - BLACK - 200 FT SPOOL ",270,mm,,,,Allcable,F6N0.25BK ,"ft, 200 (fixed)",0.00 USD/mm,0.32 USD
-,> > > > > ,HD-TB0075,"[HD-TB0075] Heat-Shrink Tubing, 25 Feet Long, 0.38"" ID Before Shrinking",0.01,"ft, 25",,McMaster-Carr,7856K76,McMaster-Carr,7856k76,"ft, 25",0.00 USD/mm,0.00 USD
+,> > > > > ,EL-WR0099,[EL-WR0099] Shielded 22AWG UL2464 4 COND,40,cm,,,,Allcable,C0762A.41.10,"ft, 1000",0.00 USD/mm,0.40 USD
+,> > > > > ,EL-WR0107,[EL-WR0107] 24AWG Stranded – White,70,cm,,,,Allcable,HU1569247WE,"ft, 1000",0.00 USD/mm,0.05 USD
+,> > > > > ,EL-WR0157,"[EL-WR0157] SELF-WRAPPING BRAIDED SLEEVING - 1/4"" - BLACK - 200 FT SPOOL ",270,mm,,,,Allcable,F6N0.25BK ,"ft, 200 (fixed)",0.00 USD/mm,0.20 USD
+,> > > > > ,HD-TB0075,"[HD-TB0075] Heat-Shrink Tubing, 25 Feet Long, 0.38"" ID Before Shrinking",0.01,"ft, 25",,McMaster-Carr,7856K76,McMaster-Carr,7856k76,"ft, 25",0.00 USD/mm,0.19 USD
 ,> > > > > ,PC-CN0059,[PC-CN0059] Male 10 pin Molex Connector Housing,1,PCE,,Molex,70107-0009,TTI Global Distribution,70107-0009,PCE,0.40 USD/PCE,0.40 USD
 ,> > > > ,EL-HR0180,"[EL-HR0180] TAZ Redgum, Y Bed Harness",1,PCE,,,,CCX Corp.*,,PCE,8.50 USD/PCE,8.50 USD
 ,> > > > > ,EL-MS0059,[EL-MS0059] Molex-CONN TERM FEMALE 22-24AWG TIN Reels of 20K,5,PCE,,Molex,16-02-0086 ,TTI Global Distribution,16-02-0086,PCE,0.02 USD/PCE,0.08 USD
 ,> > > > > ,EL-MS0205,[EL-MS0205] Molex-CONN TERM MALE 22-24AWG TIN - Reels of 20K,5,PCE,,Molex,16-02-0107,TTI Global Distribution,16-02-0107,PCE,0.02 USD/PCE,0.09 USD
 ,> > > > > ,EL-MS0247,"[EL-MS0247] Heat Shrink Tubing – 0.19-0.09 – Black, 100'",20,mm,,3M,88-01870,Electronics Distributors Corp.,88-01870,"PCE, 100'",0.00 USD/mm,0.02 USD
-,> > > > > ,EL-WR0099,[EL-WR0099] Shielded 22AWG UL2464 4 COND,45,cm,,,,Allcable,C0762A.41.10,"ft, 1000",0.00 USD/mm,0.05 USD
-,> > > > > ,EL-WR0157,"[EL-WR0157] SELF-WRAPPING BRAIDED SLEEVING - 1/4"" - BLACK - 200 FT SPOOL ",430,mm,,,,Allcable,F6N0.25BK ,"ft, 200 (fixed)",0.00 USD/mm,0.51 USD
-,> > > > > ,HD-TB0075,"[HD-TB0075] Heat-Shrink Tubing, 25 Feet Long, 0.38"" ID Before Shrinking",0.01,"ft, 25",,McMaster-Carr,7856K76,McMaster-Carr,7856k76,"ft, 25",0.00 USD/mm,0.00 USD
+,> > > > > ,EL-WR0099,[EL-WR0099] Shielded 22AWG UL2464 4 COND,45,cm,,,,Allcable,C0762A.41.10,"ft, 1000",0.00 USD/mm,0.45 USD
+,> > > > > ,EL-WR0157,"[EL-WR0157] SELF-WRAPPING BRAIDED SLEEVING - 1/4"" - BLACK - 200 FT SPOOL ",430,mm,,,,Allcable,F6N0.25BK ,"ft, 200 (fixed)",0.00 USD/mm,0.31 USD
+,> > > > > ,HD-TB0075,"[HD-TB0075] Heat-Shrink Tubing, 25 Feet Long, 0.38"" ID Before Shrinking",0.01,"ft, 25",,McMaster-Carr,7856K76,McMaster-Carr,7856k76,"ft, 25",0.00 USD/mm,0.19 USD
 ,> > > > > ,PC-CN0001,[PC-CN0001]  Molex-Conn Housing 2POS .100 W/Latch,1,PCE,,Molex,050579402,Sager Electronics,050579402,PCE,0.06 USD/PCE,0.06 USD
 ,> > > > > ,PC-CN0003,[PC-CN0003] Molex - CONN HOUSING 3POS .100 W/LATCH,1,PCE,,Molex,50-57-9403,TTI Global Distribution,0050579403,PCE,0.06 USD/PCE,0.06 USD
 ,> > > > > ,PC-CN0119,[PC-CN0119] CONN HOUSING MALE 6POS .100,1,PCE,,Molex,70107-0005,Sager Electronics,0701070005 ,PCE,0.35 USD/PCE,0.35 USD
@@ -303,10 +303,10 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,EL-MS0247,"[EL-MS0247] Heat Shrink Tubing – 0.19-0.09 – Black, 100'",205,mm,,3M,88-01870,Electronics Distributors Corp.,88-01870,"PCE, 100'",0.00 USD/mm,0.16 USD
 ,> > > > > ,EL-MS0351,"[EL-MS0351] JST - CONN TERM CRIMP PH 24-30AWG - 8,000 Unit Reel",12,PCE,,JST Sales America,SPH-002T-P0.5S,Future Electronics,,PCE,0.01 USD/PCE,0.15 USD
 ,> > > > > ,EL-MS0355,[EL-MS0355] CONN HOUSING PH 6POS 2MM WHITE,3,PCE,,JST Sales America,PHR-6,Future Electronics,PHR-6,PCE,0.04 USD/PCE,0.12 USD
-,> > > > > ,EL-WR0099,[EL-WR0099] Shielded 22AWG UL2464 4 COND,147,cm,,,,Allcable,C0762A.41.10,"ft, 1000",0.00 USD/mm,0.15 USD
-,> > > > > ,EL-WR0105,[EL-WR0105] 24AWG Stranded – Black,100,cm,,,,Allcable,HU1569247BK,"ft, 1000",0.00 USD/mm,0.01 USD
-,> > > > > ,EL-WR0157,"[EL-WR0157] SELF-WRAPPING BRAIDED SLEEVING - 1/4"" - BLACK - 200 FT SPOOL ",1350,mm,,,,Allcable,F6N0.25BK ,"ft, 200 (fixed)",0.00 USD/mm,1.60 USD
-,> > > > > ,HD-TB0075,"[HD-TB0075] Heat-Shrink Tubing, 25 Feet Long, 0.38"" ID Before Shrinking",0.03,"ft, 25",,McMaster-Carr,7856K76,McMaster-Carr,7856k76,"ft, 25",0.00 USD/mm,0.00 USD
+,> > > > > ,EL-WR0099,[EL-WR0099] Shielded 22AWG UL2464 4 COND,147,cm,,,,Allcable,C0762A.41.10,"ft, 1000",0.00 USD/mm,1.49 USD
+,> > > > > ,EL-WR0105,[EL-WR0105] 24AWG Stranded – Black,100,cm,,,,Allcable,HU1569247BK,"ft, 1000",0.00 USD/mm,0.08 USD
+,> > > > > ,EL-WR0157,"[EL-WR0157] SELF-WRAPPING BRAIDED SLEEVING - 1/4"" - BLACK - 200 FT SPOOL ",1350,mm,,,,Allcable,F6N0.25BK ,"ft, 200 (fixed)",0.00 USD/mm,0.99 USD
+,> > > > > ,HD-TB0075,"[HD-TB0075] Heat-Shrink Tubing, 25 Feet Long, 0.38"" ID Before Shrinking",0.03,"ft, 25",,McMaster-Carr,7856K76,McMaster-Carr,7856k76,"ft, 25",0.00 USD/mm,0.56 USD
 ,> > > > > ,PC-CN0050,[PC-CN0050] CONN HOUSING MALE 3POS .100,2,PCE,,,,TTI Global Distribution,0701070002,PCE,0.19 USD/PCE,0.38 USD
 ,> > > > > ,PC-CN0057,[PC-CN0057] Male 16 pin Molex Connector Housing,1,PCE,,,70107-0015,Sager Electronics,70107-0015,PCE,0.63 USD/PCE,0.63 USD
 ,> > > > ,EL-HR0183,"[EL-HR0183] TAZ Redgum, CB YZ Harness",1,PCE,,,,CCX Corp.*,,PCE,30.00 USD/PCE,30.00 USD
@@ -455,7 +455,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > > ,PP-FP0156,[PP-FP0156] Z Upper Top Plate,1,PCE,,,,"Precision Metal Manufacturing, LLC",PP-FP0156,PCE,5.98 USD/PCE,5.98 USD
 ,> > > > ,EL-HR0142,"[EL-HR0142] Z Endstop Harness, Assembled",1,PCE,,,,"FOYE, LLC",,PCE,1.40 USD/PCE,1.40 USD
 ,> > > > > ,EL-MS0205,[EL-MS0205] Molex-CONN TERM MALE 22-24AWG TIN - Reels of 20K,2,PCE,,Molex,16-02-0107,TTI Global Distribution,16-02-0107,PCE,0.02 USD/PCE,0.04 USD
-,> > > > > ,EL-WR0105,[EL-WR0105] 24AWG Stranded – Black,237,cm,,,,Allcable,HU1569247BK,"ft, 1000",0.00 USD/mm,0.02 USD
+,> > > > > ,EL-WR0105,[EL-WR0105] 24AWG Stranded – Black,237,cm,,,,Allcable,HU1569247BK,"ft, 1000",0.00 USD/mm,0.18 USD
 ,> > > > > ,EL-MS0142,[EL-MS0142] Conn Recept Faston 22-26AWG .110 - Reel of 3K,4,PCE,,,7-520365-2,TTI Global Distribution,7-520365-2,PCE,0.09 USD/PCE,0.36 USD
 ,> > > > > ,EL-MS0247,"[EL-MS0247] Heat Shrink Tubing – 0.19-0.09 – Black, 100'",120,mm,,3M,88-01870,Electronics Distributors Corp.,88-01870,"PCE, 100'",0.00 USD/mm,0.09 USD
 ,> > > > > ,EL-MS0416,"[EL-MS0416] Solder Sleeve B155-9002, Clear 0.105"" one step",2,PCE,,TE Connectivity,B-155-9002,TTI Global Distribution,B-155-9002,PCE,0.29 USD/PCE,0.58 USD
@@ -479,13 +479,13 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,HD-WA0040,"[HD-WA0040] Black-Oxide 18-8 Stainless Steel Flat Washer, M5 Screw Size, 5.3mm ID, 10.0mm OD",77,PCE,,,,Hardware Speciality,DIN125A-A2-5BL,PCE,0.01 USD/PCE,0.92 USD
 ,> > > > ,PP-FP0152,[PP-FP0152] Corner Bracket,8,PCE,,,,"Precision Metal Manufacturing, LLC",PP-FP0152,PCE,1.84 USD/PCE,14.72 USD
 ,> > > > ,PP-GP0409,[PP-GP0409] Frame Foot,4,PCE,,,,,,,,
-,> > > > > ,RM-TE0002,"[RM-TE0002] Midnight NinjaFlex™ TPE Filament, 3mm, 0.75kg Fenner Drives",0.01,"Reel, 0.75kg",,Fenner Drives,3D3011290 Midnight,Fenner Drives,3D3011290A,"Reel, 0.75kg",0.05 USD/g,0.00 USD
+,> > > > > ,RM-TE0002,"[RM-TE0002] Midnight NinjaFlex™ TPE Filament, 3mm, 0.75kg Fenner Drives",0.01,"Reel, 0.75kg",,Fenner Drives,3D3011290 Midnight,Fenner Drives,3D3011290A,"Reel, 0.75kg",0.05 USD/g,0.05 USD
 ,> > > > ,PP-GP0410,[PP-GP0410] Electronic Chassis Mount-Front,1,PCE,,,,,,,,
 ,> > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0013,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.06 USD
 ,> > > > ,PP-GP0411,[PP-GP0411] Electronic Chassis Mount-Back,2,PCE,,,,,,,,
 ,> > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0013,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.06 USD
 ,> > > > ,PP-GP0448,"[PP-GP0448] Thumbscrew Leash, LulzBot Green, Flexible",4,PCE,,,,,,,,
-,> > > > > ,RM-TE0027,"[RM-TE0027] LulzBot Green NinjaFlex TPE Filament, 3mm. 0.75kg Fenner Drives",0.01,"Reel, 0.75kg",,,,Fenner Drives,3D3261290A,"Reel, 0.75kg",0.05 USD/g,0.00 USD
+,> > > > > ,RM-TE0027,"[RM-TE0027] LulzBot Green NinjaFlex TPE Filament, 3mm. 0.75kg Fenner Drives",0.01,"Reel, 0.75kg",,,,Fenner Drives,3D3261290A,"Reel, 0.75kg",0.05 USD/g,0.01 USD
 ,> > > ,HD-BT0073,"[HD-BT0073] Class 10.9 Stl Button Head Socket Cap Screw M5 Size, 10 Mm Length, .8 Mm Pitch ",5,PCE,,,,Hardware Speciality,ISO7380-10.9-5-10,PCE,0.03 USD/PCE,0.16 USD
 ,> > > ,AS-PR0166,"[AS-PR0166]  X Carriage Assembly, Redgum",1,PCE,,,,,,,,
 ,> > > > ,HD-BL0032,[HD-BL0032] 1164-2P-06-2MR-1164-06 / GT 3 Single Sided Neoprene Belt - 1164mm by 6mm ,1,PCE,,"B & B Manufacturing, Inc",1164-2P-06 - 2MR-1164-06,"B & B Manufacturing, Inc",1164-2P-06 - 2MR-1164-06,PCE,2.93 USD/PCE,2.93 USD
@@ -548,10 +548,10 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,EL-MS0351,"[EL-MS0351] JST - CONN TERM CRIMP PH 24-30AWG - 8,000 Unit Reel",4,PCE,,JST Sales America,SPH-002T-P0.5S,Future Electronics,,PCE,0.01 USD/PCE,0.05 USD
 ,> > > > > ,EL-MS0355,[EL-MS0355] CONN HOUSING PH 6POS 2MM WHITE,1,PCE,,JST Sales America,PHR-6,Future Electronics,PHR-6,PCE,0.04 USD/PCE,0.04 USD
 ,> > > > > ,EL-MS0480,[EL-MS0480] CONN TERM MALE 20-24AWG TIN (Micro-Fit 3.0™) 12K REEL,4,PCE,,Molex,0430310001,TTI Global Distribution,43031-0001,PCE,0.02 USD/PCE,0.07 USD
-,> > > > > ,EL-WR0103,[EL-WR0103] 24AWG Stranded – Red,18,cm,,,,Allcable,HU1569247RD,"ft, 1000",0.00 USD/mm,0.00 USD
-,> > > > > ,EL-WR0105,[EL-WR0105] 24AWG Stranded – Black,18,cm,,,,Allcable,HU1569247BK,"ft, 1000",0.00 USD/mm,0.00 USD
-,> > > > > ,EL-WR0107,[EL-WR0107] 24AWG Stranded – White,18,cm,,,,Allcable,HU1569247WE,"ft, 1000",0.00 USD/mm,0.00 USD
-,> > > > > ,EL-WR0119,[EL-WR0119] 24AWG Stranded Wire – Green,18,cm,,,,Allcable,HU1569247GN,"ft, 1000",0.00 USD/mm,0.00 USD
+,> > > > > ,EL-WR0103,[EL-WR0103] 24AWG Stranded – Red,18,cm,,,,Allcable,HU1569247RD,"ft, 1000",0.00 USD/mm,0.01 USD
+,> > > > > ,EL-WR0105,[EL-WR0105] 24AWG Stranded – Black,18,cm,,,,Allcable,HU1569247BK,"ft, 1000",0.00 USD/mm,0.01 USD
+,> > > > > ,EL-WR0107,[EL-WR0107] 24AWG Stranded – White,18,cm,,,,Allcable,HU1569247WE,"ft, 1000",0.00 USD/mm,0.01 USD
+,> > > > > ,EL-WR0119,[EL-WR0119] 24AWG Stranded Wire – Green,18,cm,,,,Allcable,HU1569247GN,"ft, 1000",0.00 USD/mm,0.01 USD
 ,> > > > > ,PC-CN0101,[PC-CN0101] CONN PLUG 20POS 3MM VERT DUAL,1,PCE,,Molex,43020-2001,TTI Global Distribution,43020-2001,PCE,0.59 USD/PCE,0.59 USD
 ,> > > > ,AS-CB0062,[AS-CB0062] v2Aero Extruder Blower Harness,1,PCE,,,,CCX Corp.(DO NOT USE),,PCE,40.00 USD/PCE,40.00 USD
 ,> > > > > ,EL-FA0047,"[EL-FA0047] RB5015 Series DC Blower, 51 x 51 x 15mm, 24V",1,PCE,,"Pelonis Technologies, Inc.",RBH5015B2,"Pelonis Technologies, Inc.",RBH5015B2,PCE,6.45 USD/PCE,6.45 USD
@@ -559,7 +559,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,AS-CB0063,[AS-CB0063] v2 Aero Zero Sense Harness,1,PCE,,,,CCX Corp.(DO NOT USE),,PCE,10.00 USD/PCE,10.00 USD
 ,> > > > > ,EL-MS0480,[EL-MS0480] CONN TERM MALE 20-24AWG TIN (Micro-Fit 3.0™) 12K REEL,1,PCE,,Molex,0430310001,TTI Global Distribution,43031-0001,PCE,0.02 USD/PCE,0.02 USD
 ,> > > > > ,EL-MS0141,[EL-MS0141] Term Ring Non Ins 26-22AWG #4  Order Bulk Only,1,PCE,,Panduit,P22-4R-M,TTI Global Distribution,P22-4R-M,PCE,0.06 USD/PCE,0.06 USD
-,> > > > > ,EL-WR0040,"[EL-WR0040] Wire - Single Conductor 20AWG SOLID PTFE, RED ",24,cm,,Thermax,M16878/4BGA-2,Hardware Speciality,,"ft, 500",0.00 USD/mm,0.02 USD
+,> > > > > ,EL-WR0040,"[EL-WR0040] Wire - Single Conductor 20AWG SOLID PTFE, RED ",24,cm,,Thermax,M16878/4BGA-2,Hardware Speciality,,"ft, 500",0.00 USD/mm,0.24 USD
 ,> > > > ,AS-CB0064,[AS-CB0064] v2Aero Heatsink Fan Harness,1,PCE,,,,CCX Corp.(DO NOT USE),,PCE,20.00 USD/PCE,20.00 USD
 ,> > > > > ,EL-FA0034,[EL-FA0034] Pelonis FAN 5V 40x40x10mm Low flow,1,PCE,,"Pelonis Technologies, Inc.",C4010L05BPLB1b-7 ,"Pelonis Technologies, Inc.",C4010L05BPLB1b-7,PCE,3.92 USD/PCE,3.92 USD
 ,> > > > > ,EL-MS0480,[EL-MS0480] CONN TERM MALE 20-24AWG TIN (Micro-Fit 3.0™) 12K REEL,2,PCE,,Molex,0430310001,TTI Global Distribution,43031-0001,PCE,0.02 USD/PCE,0.04 USD
@@ -581,8 +581,8 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,AS-CB0066,[AS-CB0066] v2Aero Thermistor Harness,1,PCE,,,,CCX Corp.(DO NOT USE),,PCE,10.00 USD/PCE,10.00 USD
 ,> > > > > ,EL-MS0059,[EL-MS0059] Molex-CONN TERM FEMALE 22-24AWG TIN Reels of 20K,2,PCE,,Molex,16-02-0086 ,TTI Global Distribution,16-02-0086,PCE,0.02 USD/PCE,0.03 USD
 ,> > > > > ,EL-MS0480,[EL-MS0480] CONN TERM MALE 20-24AWG TIN (Micro-Fit 3.0™) 12K REEL,2,PCE,,Molex,0430310001,TTI Global Distribution,43031-0001,PCE,0.02 USD/PCE,0.04 USD
-,> > > > > ,EL-WR0103,[EL-WR0103] 24AWG Stranded – Red,12,cm,,,,Allcable,HU1569247RD,"ft, 1000",0.00 USD/mm,0.00 USD
-,> > > > > ,EL-WR0105,[EL-WR0105] 24AWG Stranded – Black,12,cm,,,,Allcable,HU1569247BK,"ft, 1000",0.00 USD/mm,0.00 USD
+,> > > > > ,EL-WR0103,[EL-WR0103] 24AWG Stranded – Red,12,cm,,,,Allcable,HU1569247RD,"ft, 1000",0.00 USD/mm,0.01 USD
+,> > > > > ,EL-WR0105,[EL-WR0105] 24AWG Stranded – Black,12,cm,,,,Allcable,HU1569247BK,"ft, 1000",0.00 USD/mm,0.01 USD
 ,> > > > > ,PC-CN0001,[PC-CN0001]  Molex-Conn Housing 2POS .100 W/Latch,1,PCE,,Molex,050579402,Sager Electronics,050579402,PCE,0.06 USD/PCE,0.06 USD
 ,> > > ,HD-BT0222,"[HD-BT0222] Blue-Dyed Zinc-Plated Alloy Steel Socket Head Screw M3 x 0.5 mm Thread, 50 mm Long",1,PCE,,,,Hardware Speciality,DIN912-12.9-3-50ZPTBLUE,PCE,0.34 USD/PCE,0.34 USD
 ,> > > ,HD-BT0223,"[HD-BT0223] Blue-Dyed Zinc-Plated Alloy Steel Socket Head Screw M3 x 0.5 mm Thread, 16 mm Long",2,PCE,,,,Hardware Speciality,DIN912-12.9-3-16ZPTBLUE,PCE,0.12 USD/PCE,0.24 USD
@@ -639,4 +639,4 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> ,SH-PG0019,"[SH-PG0019] Avery® White Shipping Labels for Laser Printers with TrueBlock Technology, 2 Inches x 4 Inches (5963)",1,PCE,,,S-3845,Amazon,B00006HP6D ,"pkg, 2500",0.02 USD/PCE,0.02 USD
 ,> ,SH-PG0069,"[SH-PG0069] 3M 8898 Economy Strapping Tape - 1⁄2"" x 60 yards",700,mm,,,,"Preferred Packaging Products, Inc. ",RG-300 .5”,"yd, 60",0.00 USD/mm,0.02 USD
 ,> ,SH-PG0131,"[SH-PG0131] #260 White Reinforced Gummed Tape with LulzBot Printed Logo, 10 Pack",3660,mm,,"Preferred Packaging Products, Inc. ",0815,"Preferred Packaging Products, Inc. ",0815,Roll 450' - 10pk,0.00 USD/mm,3.52 USD
-,,,,,,,,,,,,Total BoM Price:,"1,476.10 USD"
+,,,,,,,,,,,,Total BoM Price:,"1,423.96 USD"
