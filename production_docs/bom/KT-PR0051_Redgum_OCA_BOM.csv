@@ -36,14 +36,14 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > ,EL-CA0063,[EL-CA0063] 6ft Tripp Lite - USB 2.0 A/B Gold Device Cable Ferrite Chokes A Male B Male,1,PCE,T7987 6/26/2019,,U023-006,Electronics Distributors Corp.,U023-006,PCE,3.21 USD/PCE,3.21 USD
 ,> > ,EL-CA0030,"[EL-CA0030] North American - 6ft 18AWG Power Cord Cable w/ 3 Conductor PC Power Connector Socket (C13/5-15P) - Black, 5279",1,PCE,T7987 6/26/2019,,3271V86,Linvox,3271V86,PCE,1.33 USD/PCE,1.33 USD
 ,> > ,PP-IS0118,"[PP-IS0118] Extruder Cap with Inserts, Redgum",1,PCE,T7987 6/26/2019,,,,,,,
-,> > > ,HD-MS0030,"[HD-MS0030] Metric Brass Heat-Set Tapered Insert, M3-.5 Internal Thread, 3.8mm Length",2,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware), PEM IUBB-M3-1,PCE,0.04 USD/PCE,0.07 USD
+,> > > ,HD-MS0030,"[HD-MS0030] Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",2,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware), PEM IUBB-M3-1,PCE,0.04 USD/PCE,0.07 USD
 ,> > > ,PP-GP0445,"[PP-GP0445] Extruder Cap, Black, Redgum",1,PCE,,,,,,,,
 ,> > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0198,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.89 USD
 ,> > > ,DC-LB0186,[DC-LB0186] LULZBOT Plaque,1,PCE,,,,Logo Tags,,PCE,0.84 USD/PCE,0.84 USD
 ,> > > ,HD-BT0137,"[HD-BT0137] M3 x 8 Bolt, BHCS, Black-Oxide",2,PCE,,,40868,Hardware Speciality,ISO7380-10.9-3-8,PCE,0.03 USD/PCE,0.05 USD
 ,> > ,AS-PR0157,"[AS-PR0157] Feed Tube Assembly, Redgum",1,PCE,T7987 6/26/2019,,,,,,,
 ,> > > ,HD-MS0058,"[HD-MS0058] Wire Tie, 8"" Black, pk 1000",1,PCE,,,APU-08-18-0-M,Electronics Distributors Corp.,17-01125,"pkg, 1000",0.02 USD/PCE,0.02 USD
-,> > > ,HD-TB0007,"[HD-TB0007] Feed Tube, 0.187 ID X .250 OD NAT PTFE Tube",80,cm,,Zeus,15798,Professional Plastics,0.187 ID X .250 OD NAT PTFE TUBE ,"ft, 500",0.00 USD/mm,0.01 USD
+,> > > ,HD-TB0007,"[HD-TB0007] Feed Tube, 0.187 ID X .250 OD NAT PTFE Tube",80,cm,,Zeus,15798,Professional Plastics,0.187 ID X .250 OD NAT PTFE TUBE ,"ft, 500",0.00 USD/mm,0.00 USD
 ,> > > ,PP-GP0219,[PP-GP0219] Feed tube spinner v3.0,1,PCE,,,,,,,,
 ,> > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0024,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.11 USD
 ,> > ,AS-HB0006,"[AS-HB0006] TAZ Etched Modular Print Bed Heater, no felt",1,PCE,T7987 6/26/2019,,,TEMPCO ELECTRIC HEATER CORP,SHS80989,PCE,55.10 USD/PCE,55.10 USD
@@ -73,7 +73,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,PP-MP0216,"[PP-MP0216] Bed Plate, 6061",1,PCE,,,,Epocs Manufacturing,,PCE,33.50 USD/PCE,33.50 USD
 ,> > > > ,PP-MP0227,[PP-MP0227] XY Calibration Cube,1,PCE,,,,"Precision Metal Manufacturing, LLC",PP-MP0227,PCE,13.89 USD/PCE,13.89 USD
 ,> > > > ,PP-GP0238,[PP-GP0238] Flexy Bed Foot v0.1,4,PCE,,,,,,,,
-,> > > > > ,RM-TE0002,"[RM-TE0002] Midnight NinjaFlex™ TPE Filament, 3mm, 0.75kg Fenner Drives",0.01,"Reel, 0.75kg",,Fenner Drives,3D3011290 Midnight,Fenner Drives,3D3011290A,"Reel, 0.75kg",0.05 USD/g,0.02 USD
+,> > > > > ,RM-TE0002,"[RM-TE0002] Midnight NinjaFlex™ TPE Filament, 3mm, 0.75kg Fenner Drives",0.01,"Reel, 0.75kg",,Fenner Drives,3D3011290 Midnight,Fenner Drives,3D3011290A,"Reel, 0.75kg",0.05 USD/g,0.00 USD
 ,> > > > ,PP-GP0369,[PP-GP0369] Y Belt Mount,1,PCE,,,,,,,,
 ,> > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0064,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.29 USD
 ,> > > > ,PP-GP0381,[PP-GP0381] Wiper Mount,1,PCE,,,,,,,,
@@ -83,9 +83,9 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,PP-GP0395,[PP-GP0395] Bed Mount Table,4,PCE,,,,,,,,
 ,> > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0033,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.15 USD
 ,> > > > ,PP-GP0396,[PP-GP0396] Bed Corner,4,PCE,,,,,,,,
-,> > > > > ,RM-TE0002,"[RM-TE0002] Midnight NinjaFlex™ TPE Filament, 3mm, 0.75kg Fenner Drives",0.01,"Reel, 0.75kg",,Fenner Drives,3D3011290 Midnight,Fenner Drives,3D3011290A,"Reel, 0.75kg",0.05 USD/g,0.28 USD
+,> > > > > ,RM-TE0002,"[RM-TE0002] Midnight NinjaFlex™ TPE Filament, 3mm, 0.75kg Fenner Drives",0.01,"Reel, 0.75kg",,Fenner Drives,3D3011290 Midnight,Fenner Drives,3D3011290A,"Reel, 0.75kg",0.05 USD/g,0.00 USD
 ,> > > > ,PP-GP0446,[PP-GP0446] Heater bed stand off,1,PCE,,,,,,,,
-,> > > > > ,RM-TE0002,"[RM-TE0002] Midnight NinjaFlex™ TPE Filament, 3mm, 0.75kg Fenner Drives",0.01,"Reel, 0.75kg",,Fenner Drives,3D3011290 Midnight,Fenner Drives,3D3011290A,"Reel, 0.75kg",0.05 USD/g,0.02 USD
+,> > > > > ,RM-TE0002,"[RM-TE0002] Midnight NinjaFlex™ TPE Filament, 3mm, 0.75kg Fenner Drives",0.01,"Reel, 0.75kg",,Fenner Drives,3D3011290 Midnight,Fenner Drives,3D3011290A,"Reel, 0.75kg",0.05 USD/g,0.00 USD
 ,> > > > ,PP-GP0449,"[PP-GP0449] Auxiliary Bed Mount Cover, Black",1,PCE,,,,,,,,
 ,> > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0049,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.22 USD
 ,> > > > ,AS-PR0121,[AS-PR0121] Y-Bearing Holder Assembly,4,PCE,,,,,,,,
@@ -141,7 +141,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,HD-MS0158,"[HD-MS0158] Metric Brass Heat-Set Insert For Plastics Tapered, M5-.8 Internal Thread, 6.7mm Length",1,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware),PEM IUBB-M5-1 ,PCE,0.07 USD/PCE,0.07 USD
 ,> > > > ,EL-HR0146,"[EL-HR0146] Bed Extension Harness, Assembled",1,PCE,,,,"FOYE, LLC",,PCE,0.80 USD/PCE,0.80 USD
 ,> > > > > ,PC-CN0050,[PC-CN0050] CONN HOUSING MALE 3POS .100,1,PCE,,,,TTI Global Distribution,0701070002,PCE,0.19 USD/PCE,0.19 USD
-,> > > > > ,EL-WR0119,[EL-WR0119] 24AWG Stranded Wire – Green,22,cm,,,,Allcable,HU1569247GN,"ft, 1000",0.00 USD/mm,0.02 USD
+,> > > > > ,EL-WR0119,[EL-WR0119] 24AWG Stranded Wire – Green,22,cm,,,,Allcable,HU1569247GN,"ft, 1000",0.00 USD/mm,0.00 USD
 ,> > > > > ,EL-WR0105,[EL-WR0105] 24AWG Stranded – Black,5.5,cm,,,,Allcable,HU1569247BK,"ft, 1000",0.00 USD/mm,0.00 USD
 ,> > > > > ,EL-MS0416,"[EL-MS0416] Solder Sleeve B155-9002, Clear 0.105"" one step",1,PCE,,TE Connectivity,B-155-9002,TTI Global Distribution,B-155-9002,PCE,0.29 USD/PCE,0.29 USD
 ,> > > > > ,EL-MS0329,"[EL-MS0329] TVS Diode – 1500W, 5V Reverse Standoff, 6V Breakdown, 9.4V Clamp, 200A Surge",1,PCE,,Vishay,1N6373-E3/54 ,Digi-Key Corp,1N6373-E3/54 ,PCE,0.36 USD/PCE,0.36 USD
@@ -196,7 +196,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,EL-CA0078,"[EL-CA0078] Flat Cables .050"" 10C 10 COLOR 28AWG STRANDED",200,mm,,3M,3302/10-300,TTI Global Distribution,3302/10-300,"ft, 300",0.00 USD/mm,0.17 USD
 ,> > > > ,EL-HR0148,"[EL-HR0148] CB Bed Power Harness, Assembled",1,PCE,T7785 6/26/2019,,,"FOYE, LLC",,PCE,4.88 USD/PCE,4.88 USD
 ,> > > > > ,EL-MS0008,"[EL-MS0008] Anderson-Heavy Duty Power Connectors HOUSING ONLY, BLACK-BULK POWERPOLE 15/45",2,PCE,,Anderson Power Products,879-1327G6-BK,Sager Electronics,879-1327G6-BK,PCE,0.19 USD/PCE,0.38 USD
-,> > > > > ,EL-WR0123,[EL-WR0123] 16AWG Stranded Wire – White,60,cm,,,,Allcable,HU15691626WE,"ft, 1000",0.00 USD/mm,0.17 USD
+,> > > > > ,EL-WR0123,[EL-WR0123] 16AWG Stranded Wire – White,60,cm,,,,Allcable,HU15691626WE,"ft, 1000",0.00 USD/mm,0.02 USD
 ,> > > > > ,EL-MS0010,[EL-MS0010] Heavy Duty Power Connectors POWERPOLE 15A CONT,2,PCE,,Anderson Power Products,1332-BK,Sager Electronics,1332-BK,PCE,0.11 USD/PCE,0.23 USD
 ,> > > > > ,EL-MS0361,[EL-MS0361] 16 AWG 6.0mm Pin Length Power Phase Black Single Wire - Insulated Ferrule ,2,PCE,,Panduit,FSD78-6-D,TTI Global Distribution,FSD78-6-D,PCE,0.17 USD/PCE,0.34 USD
 ,> > > > > ,PC-CN0032,[PC-CN0032] Term Block Plug 2POS STR 5.08MM,1,PCE,,Molex,0395300002,TTI Global Distribution,0395300002,PCE,0.46 USD/PCE,0.46 USD
@@ -210,8 +210,8 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,,,,,,,,,CCX Corp.*,,PCE,9.18 USD/PCE,9.18 USD
 ,> > > > > ,EL-MS0361,[EL-MS0361] 16 AWG 6.0mm Pin Length Power Phase Black Single Wire - Insulated Ferrule ,6,PCE,,Panduit,FSD78-6-D,TTI Global Distribution,FSD78-6-D,PCE,0.17 USD/PCE,1.01 USD
 ,> > > > > ,EL-MS0497,[EL-MS0497] CONN SPADE TERM 16-22AWG #6 RED,6,PCE,,TE Connectivity,2-34541-1,TTI Global Distribution,2-34541-1,PCE,0.10 USD/PCE,0.62 USD
-,> > > > > ,EL-WR0106,[EL-WR0106] 16AWG Stranded – Red,165,cm,,,,Allcable,HU15691626RD,"ft, 1000",0.00 USD/mm,0.48 USD
-,> > > > > ,EL-WR0121,[EL-WR0121] 16AWG Stranded Wire – Black,165,cm,,,,Allcable,HU15691626BK,"ft, 1000",0.00 USD/mm,0.48 USD
+,> > > > > ,EL-WR0106,[EL-WR0106] 16AWG Stranded – Red,165,cm,,,,Allcable,HU15691626RD,"ft, 1000",0.00 USD/mm,0.05 USD
+,> > > > > ,EL-WR0121,[EL-WR0121] 16AWG Stranded Wire – Black,165,cm,,,,Allcable,HU15691626BK,"ft, 1000",0.00 USD/mm,0.05 USD
 ,> > > > > ,PC-CN0036,[PC-CN0036] Term Block Plug 6POS STR 5.08mm,1,PCE,,Molex,39530-0006,TTI Global Distribution,03953000006,PCE,1.40 USD/PCE,1.40 USD
 ,> > > > ,EL-HR0157,"[EL-HR0157] CB Switch to PSU Harness, Assembled",1,PCE,T7785 6/26/2019,,,FOYE,,PCE,1.88 USD/PCE,1.88 USD
 ,,,,,,,,,"FOYE, LLC",,PCE,1.88 USD/PCE,1.88 USD
@@ -238,9 +238,9 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,EL-MS0141,[EL-MS0141] Term Ring Non Ins 26-22AWG #4  Order Bulk Only,2,PCE,,Panduit,P22-4R-M,TTI Global Distribution,P22-4R-M,PCE,0.06 USD/PCE,0.12 USD
 ,> > > > > ,EL-MS0329,"[EL-MS0329] TVS Diode – 1500W, 5V Reverse Standoff, 6V Breakdown, 9.4V Clamp, 200A Surge",1,PCE,,Vishay,1N6373-E3/54 ,Digi-Key Corp,1N6373-E3/54 ,PCE,0.36 USD/PCE,0.36 USD
 ,> > > > > ,EL-MS0416,"[EL-MS0416] Solder Sleeve B155-9002, Clear 0.105"" one step",1,PCE,,TE Connectivity,B-155-9002,TTI Global Distribution,B-155-9002,PCE,0.29 USD/PCE,0.29 USD
-,> > > > > ,EL-WR0099,[EL-WR0099] Shielded 22AWG UL2464 4 COND,18,cm,,,,Allcable,C0762A.41.10,"ft, 1000",0.00 USD/mm,0.18 USD
-,> > > > > ,EL-WR0105,[EL-WR0105] 24AWG Stranded – Black,12,cm,,,,Allcable,HU1569247BK,"ft, 1000",0.00 USD/mm,0.01 USD
-,> > > > > ,EL-WR0119,[EL-WR0119] 24AWG Stranded Wire – Green,49,cm,,,,Allcable,HU1569247GN,"ft, 1000",0.00 USD/mm,0.04 USD
+,> > > > > ,EL-WR0099,[EL-WR0099] Shielded 22AWG UL2464 4 COND,18,cm,,,,Allcable,C0762A.41.10,"ft, 1000",0.00 USD/mm,0.02 USD
+,> > > > > ,EL-WR0105,[EL-WR0105] 24AWG Stranded – Black,12,cm,,,,Allcable,HU1569247BK,"ft, 1000",0.00 USD/mm,0.00 USD
+,> > > > > ,EL-WR0119,[EL-WR0119] 24AWG Stranded Wire – Green,49,cm,,,,Allcable,HU1569247GN,"ft, 1000",0.00 USD/mm,0.00 USD
 ,> > > > > ,PC-CN0003,[PC-CN0003] Molex - CONN HOUSING 3POS .100 W/LATCH,1,PCE,,Molex,50-57-9403,TTI Global Distribution,0050579403,PCE,0.06 USD/PCE,0.06 USD
 ,> > > > > ,PC-CN0060,[PC-CN0060] Female 10 pin Molex Connector Housing ,1,PCE,,,50-57-9410,TTI Global Distribution,50-57-9410,PCE,0.18 USD/PCE,0.18 USD
 ,> > > > ,EL-HR0174,"[EL-HR0174] TAZ Redgum, Bed Power Harness",1,PCE,T7785 6/26/2019,,,CCX Corp.*,,PCE,9.76 USD/PCE,9.76 USD
@@ -253,17 +253,17 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,EL-MS0059,[EL-MS0059] Molex-CONN TERM FEMALE 22-24AWG TIN Reels of 20K,22,PCE,,Molex,16-02-0086 ,TTI Global Distribution,16-02-0086,PCE,0.02 USD/PCE,0.35 USD
 ,> > > > > ,EL-MS0062,[EL-MS0062] MOLEX-CONN HOUSING 4POS .100 W/LATCH,1,PCE,,,050579404,Sager Electronics,050579404,PCE,0.06 USD/PCE,0.06 USD
 ,> > > > > ,EL-MS0141,[EL-MS0141] Term Ring Non Ins 26-22AWG #4  Order Bulk Only,2,PCE,,Panduit,P22-4R-M,TTI Global Distribution,P22-4R-M,PCE,0.06 USD/PCE,0.12 USD
-,> > > > > ,EL-MS0259,"[EL-MS0259] Heat Shrink DL WL Q53X 3/4""",4.25,cm,,Qualtek,Q5-3X-3/4-01-QB48IN-5,Electronics Distributors Corp.,67-30751,"PCE ft, 4",0.00 USD/mm,0.19 USD
+,> > > > > ,EL-MS0259,"[EL-MS0259] Heat Shrink DL WL Q53X 3/4""",4.25,cm,,Qualtek,Q5-3X-3/4-01-QB48IN-5,Electronics Distributors Corp.,67-30751,"PCE ft, 4",0.00 USD/mm,0.02 USD
 ,> > > > > ,EL-MS0342,[EL-MS0342] Ferrite Tubular Bead 7.87MM RoHS Status,1,PCE,,Laird Technologies,28B0625-100,Sager Electronics,28B0625-100,PCE,0.24 USD/PCE,0.24 USD
 ,> > > > > ,EL-MS0362,[EL-MS0362] 24 AWG 6.0mm Pin Length Single Wire - Insulated Ferrule,2,PCE,,Panduit,FSD73-6-D,Digi-Key Corp,FSD74-8-D,PCE,0.18 USD/PCE,0.35 USD
-,> > > > > ,EL-WR0099,[EL-WR0099] Shielded 22AWG UL2464 4 COND,17.5,cm,,,,Allcable,C0762A.41.10,"ft, 1000",0.00 USD/mm,0.18 USD
-,> > > > > ,EL-WR0103,[EL-WR0103] 24AWG Stranded – Red,40,cm,,,,Allcable,HU1569247RD,"ft, 1000",0.00 USD/mm,0.03 USD
-,> > > > > ,EL-WR0104,[EL-WR0104] 24AWG Stranded – Orange,40,cm,,,,Allcable,HU1569247OE,"ft, 1000",0.00 USD/mm,0.03 USD
-,> > > > > ,EL-WR0105,[EL-WR0105] 24AWG Stranded – Black,20,cm,,,,Allcable,HU1569247BK,"ft, 1000",0.00 USD/mm,0.02 USD
-,> > > > > ,EL-WR0107,[EL-WR0107] 24AWG Stranded – White,20,cm,,,,Allcable,HU1569247WE,"ft, 1000",0.00 USD/mm,0.02 USD
-,> > > > > ,EL-WR0109,[EL-WR0109] 24AWG Stranded – Yellow,20,cm,,,,Allcable,HU1569247YW,"ft, 1000",0.00 USD/mm,0.02 USD
-,> > > > > ,EL-WR0111,[EL-WR0111] 24AWG Stranded – Blue,20,cm,,,,Allcable,HU1569247BE,"ft, 1000",0.00 USD/mm,0.02 USD
-,> > > > > ,EL-WR0119,[EL-WR0119] 24AWG Stranded Wire – Green,20,cm,,,,Allcable,HU1569247GN,"ft, 1000",0.00 USD/mm,0.02 USD
+,> > > > > ,EL-WR0099,[EL-WR0099] Shielded 22AWG UL2464 4 COND,17.5,cm,,,,Allcable,C0762A.41.10,"ft, 1000",0.00 USD/mm,0.02 USD
+,> > > > > ,EL-WR0103,[EL-WR0103] 24AWG Stranded – Red,40,cm,,,,Allcable,HU1569247RD,"ft, 1000",0.00 USD/mm,0.00 USD
+,> > > > > ,EL-WR0104,[EL-WR0104] 24AWG Stranded – Orange,40,cm,,,,Allcable,HU1569247OE,"ft, 1000",0.00 USD/mm,0.00 USD
+,> > > > > ,EL-WR0105,[EL-WR0105] 24AWG Stranded – Black,20,cm,,,,Allcable,HU1569247BK,"ft, 1000",0.00 USD/mm,0.00 USD
+,> > > > > ,EL-WR0107,[EL-WR0107] 24AWG Stranded – White,20,cm,,,,Allcable,HU1569247WE,"ft, 1000",0.00 USD/mm,0.00 USD
+,> > > > > ,EL-WR0109,[EL-WR0109] 24AWG Stranded – Yellow,20,cm,,,,Allcable,HU1569247YW,"ft, 1000",0.00 USD/mm,0.00 USD
+,> > > > > ,EL-WR0111,[EL-WR0111] 24AWG Stranded – Blue,20,cm,,,,Allcable,HU1569247BE,"ft, 1000",0.00 USD/mm,0.00 USD
+,> > > > > ,EL-WR0119,[EL-WR0119] 24AWG Stranded Wire – Green,20,cm,,,,Allcable,HU1569247GN,"ft, 1000",0.00 USD/mm,0.00 USD
 ,> > > > > ,PC-CN0001,[PC-CN0001]  Molex-Conn Housing 2POS .100 W/Latch,2,PCE,,Molex,050579402,Sager Electronics,050579402,PCE,0.06 USD/PCE,0.11 USD
 ,> > > > > ,PC-CN0032,[PC-CN0032] Term Block Plug 2POS STR 5.08MM,2,PCE,,Molex,0395300002,TTI Global Distribution,0395300002,PCE,0.46 USD/PCE,0.92 USD
 ,> > > > > ,PC-CN0058,[PC-CN0058] Female 16 pin Molex connector housing,1,PCE,,,50-57-9416,TTI Global Distribution,50-57-9416,PCE,0.33 USD/PCE,0.33 USD
@@ -274,10 +274,10 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,EL-MS0133,"[EL-MS0133] CONN, RCPT, 14 POS w/Brass Inserts",1,PCE,,,,TTI Global Distribution,211103-1,PCE,3.39 USD/PCE,3.39 USD
 ,> > > > > ,EL-MS0141,[EL-MS0141] Term Ring Non Ins 26-22AWG #4  Order Bulk Only,1,PCE,,Panduit,P22-4R-M,TTI Global Distribution,P22-4R-M,PCE,0.06 USD/PCE,0.06 USD
 ,> > > > > ,EL-MS0362,[EL-MS0362] 24 AWG 6.0mm Pin Length Single Wire - Insulated Ferrule,2,PCE,,Panduit,FSD73-6-D,Digi-Key Corp,FSD74-8-D,PCE,0.18 USD/PCE,0.35 USD
-,> > > > > ,EL-WR0099,[EL-WR0099] Shielded 22AWG UL2464 4 COND,13,cm,,,,Allcable,C0762A.41.10,"ft, 1000",0.00 USD/mm,0.13 USD
-,> > > > > ,EL-WR0103,[EL-WR0103] 24AWG Stranded – Red,20,cm,,,,Allcable,HU1569247RD,"ft, 1000",0.00 USD/mm,0.02 USD
-,> > > > > ,EL-WR0104,[EL-WR0104] 24AWG Stranded – Orange,26,cm,,,,Allcable,HU1569247OE,"ft, 1000",0.00 USD/mm,0.02 USD
-,> > > > > ,EL-WR0105,[EL-WR0105] 24AWG Stranded – Black,10,cm,,,,Allcable,HU1569247BK,"ft, 1000",0.00 USD/mm,0.01 USD
+,> > > > > ,EL-WR0099,[EL-WR0099] Shielded 22AWG UL2464 4 COND,13,cm,,,,Allcable,C0762A.41.10,"ft, 1000",0.00 USD/mm,0.01 USD
+,> > > > > ,EL-WR0103,[EL-WR0103] 24AWG Stranded – Red,20,cm,,,,Allcable,HU1569247RD,"ft, 1000",0.00 USD/mm,0.00 USD
+,> > > > > ,EL-WR0104,[EL-WR0104] 24AWG Stranded – Orange,26,cm,,,,Allcable,HU1569247OE,"ft, 1000",0.00 USD/mm,0.00 USD
+,> > > > > ,EL-WR0105,[EL-WR0105] 24AWG Stranded – Black,10,cm,,,,Allcable,HU1569247BK,"ft, 1000",0.00 USD/mm,0.00 USD
 ,> > > > > ,PC-CN0001,[PC-CN0001]  Molex-Conn Housing 2POS .100 W/Latch,1,PCE,,Molex,050579402,Sager Electronics,050579402,PCE,0.06 USD/PCE,0.06 USD
 ,> > > > > ,PC-CN0032,[PC-CN0032] Term Block Plug 2POS STR 5.08MM,1,PCE,,Molex,0395300002,TTI Global Distribution,0395300002,PCE,0.46 USD/PCE,0.46 USD
 ,> > > > ,EL-HR0177,"[EL-HR0177] TAZ Redgum, CB Y End-Stop Harness",1,PCE,T7785 6/26/2019,,,CCX Corp.*,,PCE,2.33 USD/PCE,2.33 USD
@@ -285,7 +285,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,EL-MS0141,[EL-MS0141] Term Ring Non Ins 26-22AWG #4  Order Bulk Only,1,PCE,,Panduit,P22-4R-M,TTI Global Distribution,P22-4R-M,PCE,0.06 USD/PCE,0.06 USD
 ,> > > > > ,EL-MS0329,"[EL-MS0329] TVS Diode – 1500W, 5V Reverse Standoff, 6V Breakdown, 9.4V Clamp, 200A Surge",1,PCE,,Vishay,1N6373-E3/54 ,Digi-Key Corp,1N6373-E3/54 ,PCE,0.36 USD/PCE,0.36 USD
 ,> > > > > ,EL-MS0416,"[EL-MS0416] Solder Sleeve B155-9002, Clear 0.105"" one step",1,PCE,,TE Connectivity,B-155-9002,TTI Global Distribution,B-155-9002,PCE,0.29 USD/PCE,0.29 USD
-,> > > > > ,EL-WR0120,[EL-WR0120] 24AWG Stranded Wire – Purple,67,cm,,,,Allcable,HU1569247VT,"ft, 1000",0.00 USD/mm,0.05 USD
+,> > > > > ,EL-WR0120,[EL-WR0120] 24AWG Stranded Wire – Purple,67,cm,,,,Allcable,HU1569247VT,"ft, 1000",0.00 USD/mm,0.01 USD
 ,> > > > > ,PC-CN0003,[PC-CN0003] Molex - CONN HOUSING 3POS .100 W/LATCH,2,PCE,,Molex,50-57-9403,TTI Global Distribution,0050579403,PCE,0.06 USD/PCE,0.12 USD
 ,> > > > ,EL-HR0178,"[EL-HR0178] TAZ Redgum, Extruder Harness",1,PCE,T7785 6/26/2019,,,CCX Corp.*,,PCE,26.40 USD/PCE,26.40 USD
 ,> > > > > ,EL-MS0205,[EL-MS0205] Molex-CONN TERM MALE 22-24AWG TIN - Reels of 20K,14,PCE,,Molex,16-02-0107,TTI Global Distribution,16-02-0107,PCE,0.02 USD/PCE,0.26 USD
@@ -342,8 +342,8 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,EL-MS0141,[EL-MS0141] Term Ring Non Ins 26-22AWG #4  Order Bulk Only,3,PCE,,Panduit,P22-4R-M,TTI Global Distribution,P22-4R-M,PCE,0.06 USD/PCE,0.18 USD
 ,> > > > > ,EL-MS0247,"[EL-MS0247] Heat Shrink Tubing – 0.19-0.09 – Black, 100'",25,mm,,3M,88-01870,Electronics Distributors Corp.,88-01870,"PCE, 100'",0.00 USD/mm,0.02 USD
 ,> > > > > ,EL-MS0434,"[EL-MS0434] Heat Shrink Tubing – 0.19-0.09 – Red, 250'",25,mm,,,88-01872 ,Electronics Distributors Corp.,88-01872 ,"ft, 250",0.00 USD/mm,0.02 USD
-,> > > > > ,EL-WR0099,[EL-WR0099] Shielded 22AWG UL2464 4 COND,75,cm,,,,Allcable,C0762A.41.10,"ft, 1000",0.00 USD/mm,0.76 USD
-,> > > > > ,EL-WR0105,[EL-WR0105] 24AWG Stranded – Black,60,cm,,,,Allcable,HU1569247BK,"ft, 1000",0.00 USD/mm,0.05 USD
+,> > > > > ,EL-WR0099,[EL-WR0099] Shielded 22AWG UL2464 4 COND,75,cm,,,,Allcable,C0762A.41.10,"ft, 1000",0.00 USD/mm,0.08 USD
+,> > > > > ,EL-WR0105,[EL-WR0105] 24AWG Stranded – Black,60,cm,,,,Allcable,HU1569247BK,"ft, 1000",0.00 USD/mm,0.00 USD
 ,> > > > > ,PC-CN0058,[PC-CN0058] Female 16 pin Molex connector housing,1,PCE,,,50-57-9416,TTI Global Distribution,50-57-9416,PCE,0.33 USD/PCE,0.33 USD
 ,> > > > ,EL-HR0184,"[EL-HR0184] TAZ Redgum, CB Bed Harness",1,PCE,T7785 6/26/2019,,,CCX Corp.*,,PCE,11.98 USD/PCE,11.98 USD
 ,> > > > > ,EL-MS0059,[EL-MS0059] Molex-CONN TERM FEMALE 22-24AWG TIN Reels of 20K,8,PCE,,Molex,16-02-0086 ,TTI Global Distribution,16-02-0086,PCE,0.02 USD/PCE,0.13 USD
@@ -353,8 +353,8 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,EL-MS0329,"[EL-MS0329] TVS Diode – 1500W, 5V Reverse Standoff, 6V Breakdown, 9.4V Clamp, 200A Surge",1,PCE,,Vishay,1N6373-E3/54 ,Digi-Key Corp,1N6373-E3/54 ,PCE,0.36 USD/PCE,0.36 USD
 ,> > > > > ,EL-MS0416,"[EL-MS0416] Solder Sleeve B155-9002, Clear 0.105"" one step",1,PCE,,TE Connectivity,B-155-9002,TTI Global Distribution,B-155-9002,PCE,0.29 USD/PCE,0.29 USD
 ,> > > > > ,EL-MS0540,[EL-MS0540] Ferrite Core277 OHM Hinged,1,PCE,,Laird Technologies,28A0434-0A2,Sager Electronics,28A0434-0A2,PCE,0.53 USD/PCE,0.53 USD
-,> > > > > ,EL-WR0103,[EL-WR0103] 24AWG Stranded – Red,38,cm,,,,Allcable,HU1569247RD,"ft, 1000",0.00 USD/mm,0.03 USD
-,> > > > > ,EL-WR0109,[EL-WR0109] 24AWG Stranded – Yellow,56,cm,,,,Allcable,HU1569247YW,"ft, 1000",0.00 USD/mm,0.04 USD
+,> > > > > ,EL-WR0103,[EL-WR0103] 24AWG Stranded – Red,38,cm,,,,Allcable,HU1569247RD,"ft, 1000",0.00 USD/mm,0.00 USD
+,> > > > > ,EL-WR0109,[EL-WR0109] 24AWG Stranded – Yellow,56,cm,,,,Allcable,HU1569247YW,"ft, 1000",0.00 USD/mm,0.00 USD
 ,> > > > > ,PC-CN0001,[PC-CN0001]  Molex-Conn Housing 2POS .100 W/Latch,1,PCE,,Molex,050579402,Sager Electronics,050579402,PCE,0.06 USD/PCE,0.06 USD
 ,> > > > > ,PC-CN0003,[PC-CN0003] Molex - CONN HOUSING 3POS .100 W/LATCH,1,PCE,,Molex,50-57-9403,TTI Global Distribution,0050579403,PCE,0.06 USD/PCE,0.06 USD
 ,> > > > ,EL-HR0185,"[EL-HR0185] TAZ Redgum, CB Z Endstop Harness, Assembled",1,PCE,T7785 6/26/2019,,,CCX Corp.*,,PCE,8.52 USD/PCE,8.52 USD
@@ -362,7 +362,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,EL-MS0141,[EL-MS0141] Term Ring Non Ins 26-22AWG #4  Order Bulk Only,1,PCE,,Panduit,P22-4R-M,TTI Global Distribution,P22-4R-M,PCE,0.06 USD/PCE,0.06 USD
 ,> > > > > ,EL-MS0329,"[EL-MS0329] TVS Diode – 1500W, 5V Reverse Standoff, 6V Breakdown, 9.4V Clamp, 200A Surge",1,PCE,,Vishay,1N6373-E3/54 ,Digi-Key Corp,1N6373-E3/54 ,PCE,0.36 USD/PCE,0.36 USD
 ,> > > > > ,EL-MS0416,"[EL-MS0416] Solder Sleeve B155-9002, Clear 0.105"" one step",1,PCE,,TE Connectivity,B-155-9002,TTI Global Distribution,B-155-9002,PCE,0.29 USD/PCE,0.29 USD
-,> > > > > ,EL-WR0107,[EL-WR0107] 24AWG Stranded – White,67,cm,,,,Allcable,HU1569247WE,"ft, 1000",0.00 USD/mm,0.05 USD
+,> > > > > ,EL-WR0107,[EL-WR0107] 24AWG Stranded – White,67,cm,,,,Allcable,HU1569247WE,"ft, 1000",0.00 USD/mm,0.01 USD
 ,> > > > > ,PC-CN0001,[PC-CN0001]  Molex-Conn Housing 2POS .100 W/Latch,1,PCE,,Molex,050579402,Sager Electronics,050579402,PCE,0.06 USD/PCE,0.06 USD
 ,> > > > > ,PC-CN0003,[PC-CN0003] Molex - CONN HOUSING 3POS .100 W/LATCH,1,PCE,,Molex,50-57-9403,TTI Global Distribution,0050579403,PCE,0.06 USD/PCE,0.06 USD
 ,> > > > ,PP-IS0116,"[PP-IS0116] Y Cable Mount with Inserts, Redgum",1,PCE,T7785 6/26/2019,,,,,,,
@@ -522,13 +522,13 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,HD-BT0204,"[HD-BT0204] Black-Oxide Alloy Steel Hex Drive Flat Head Screw M3 x 0.5 mm Thread, 22 mm Long",2,PCE,T7678 6/26/2019,,,Hardware Speciality,DIN7991-10.9-3-22,PCE,0.05 USD/PCE,0.10 USD
 ,> > > > ,HD-WA0038,"[HD-WA0038] Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",6,PCE,T7678 6/26/2019,,,Hardware Speciality,DIN125A-A2-3BL,PCE,0.01 USD/PCE,0.06 USD
 ,> > > > ,PP-IS0117,"[PP-IS0117] X Carriage Cover with Inserts, Redgum",1,PCE,T7678 6/26/2019,,,,,,,
-,> > > > > ,HD-MS0030,"[HD-MS0030] Metric Brass Heat-Set Tapered Insert, M3-.5 Internal Thread, 3.8mm Length",3,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware), PEM IUBB-M3-1,PCE,0.04 USD/PCE,0.11 USD
+,> > > > > ,HD-MS0030,"[HD-MS0030] Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",3,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware), PEM IUBB-M3-1,PCE,0.04 USD/PCE,0.11 USD
 ,> > > > > ,PP-GP0443,"[PP-GP0443] X Carriage Cover, Black, Redgum",1,PCE,,,,,,,,
 ,> > > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0181,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.81 USD
 ,> > > > ,PP-GP0379,[PP-GP0379] X Tensioner Clamp,1,PCE,T7678 6/26/2019,,,,,,,
 ,> > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0003,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.01 USD
 ,> > > > ,PP-IS0102,[PP-IS0102] X-Belt Tensioner with Inserts,1,PCE,T7678 6/26/2019,,,,,,,
-,> > > > > ,HD-MS0030,"[HD-MS0030] Metric Brass Heat-Set Tapered Insert, M3-.5 Internal Thread, 3.8mm Length",2,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware), PEM IUBB-M3-1,PCE,0.04 USD/PCE,0.07 USD
+,> > > > > ,HD-MS0030,"[HD-MS0030] Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",2,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware), PEM IUBB-M3-1,PCE,0.04 USD/PCE,0.07 USD
 ,> > > > > ,PP-GP0378,[PP-GP0378] X Belt Tensioner,1,PCE,,,,,,,,
 ,> > > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0013,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.06 USD
 ,> > > > ,AS-PR0158,"[AS-PR0158] X Carriage Sub-assembly, Redgum",1,PCE,T7678 6/26/2019,,,,,,,
@@ -542,7 +542,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > > > ,RM-AB0104,"[RM-AB0104] Chroma Strand ABS Filament, Lulzbot Green 2.85mm, 5 lb reel",0.0001,"Reel, 5lb",,"Chroma Strand Labs, LLC",,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.00 USD
 ,> > > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0181,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.81 USD
 ,> > > > ,AS-PR0159,"[AS-PR0159] X Double Bearing Sub-assembly, Redgum",1,PCE,T7678 6/26/2019,,,,,,,
-,> > > > > ,HD-MS0030,"[HD-MS0030] Metric Brass Heat-Set Tapered Insert, M3-.5 Internal Thread, 3.8mm Length",3,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware), PEM IUBB-M3-1,PCE,0.04 USD/PCE,0.11 USD
+,> > > > > ,HD-MS0030,"[HD-MS0030] Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",3,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware), PEM IUBB-M3-1,PCE,0.04 USD/PCE,0.11 USD
 ,> > > > > ,HD-BT0203,"[HD-BT0203] Black-Oxide Alloy Steel Socket Head Screw M3 x 0.5 mm Thread, 60 mm Long",2,PCE,,,,McMaster-Carr,91290A181,PCE,0.31 USD/PCE,0.63 USD
 ,> > > > > ,HD-NT0001,"[HD-NT0001] Metric Zinc-Plated Steel Nylon-Insert Locknut, Class 8, M3 Screw sz, .5MM pitch, 5.5MM W, 4MM H",2,PCE,,,40143,Fastenal,40143,PCE,0.01 USD/PCE,0.02 USD
 ,> > > > > ,AS-PR0155,"[AS-PR0155] X Double Bearing Holder with Bushings, Redgum",1,PCE,,,,,,,,
