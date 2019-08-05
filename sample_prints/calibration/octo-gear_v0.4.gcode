@@ -60,7 +60,7 @@ M117 Heating... ; progress indicator message on LCD
 M109 R225 ; wait for extruder to reach printing temp
 M190 S60 ; wait for bed to reach printing temp
 G1 Z2 E0 F75 ; prime tiny bit of filament into the nozzle
-M117 TAZ 6 Printing... ; progress indicator message on LCD
+M117 TAZ Workhorse Printing... ; progress indicator message on LCD
 
 M221 S100 T0
 G92 E0
