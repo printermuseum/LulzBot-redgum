@@ -15,7 +15,18 @@ G90 					; absolute positioning
 M82 					; set extruder to absolute mode
 G92 E0 					; set extruder position to 0
 M140 S112 ; start bed heating up
-G28 					; home all axes
+G28                       ; Home Axis
+G0 X160 F9999             ; Move toolhead to the right
+G0 Z5 F6000               ; Move to bottom of printer
+G91                       ; Set relative motion mode
+M211 S0		  	  ; Turn off soft endstops
+M400                      ; Finish moves
+G0 Z-15 F500              ; Skip steppers against lower Z mounts
+G90                       ; Return to absolute mode
+M400                      ; Finish moves
+M211 S1			  ; Turn soft endstops back on
+M400                      ; Finish moves
+G28                       ; Rehome
 G0 X0 Y187 Z156 F200 			; move away from endstops
 M117 Mini 2 Wiping...			; progress indicator message on LCD
 M109 R170 	; soften filament before retraction
